@@ -52,11 +52,15 @@
           <h1 style="margin: 0; font-weight: 300; font-size: var(--text-hero); line-height: 0.95; letter-spacing: 0.04em; text-wrap: balance">{{ t.hero.mottoA }}<span style="font-weight: 400; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .16em">{{ t.hero.mottoHl }}</span><span style="color: var(--accent); font-weight: 400">.</span></h1>
           <div style="font-size: var(--text-l); line-height: 1.3">{{ t.hero.sub }}</div>
         </div>
+        <div style="display: flex; flex-direction: column; gap: var(--space-3); max-width: 900px; font-size: var(--text-s); line-height: 1.3; text-wrap: pretty">
+          <p style="margin: 0">{{ t.hero.introA }}</p>
+          <p style="margin: 0">{{ t.hero.introB }}</p>
+        </div>
       </div>
       <nav style="display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: end">
-        <ol style="flex: 1 1 320px; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; font-size: var(--text-s); line-height: 1.25">
+        <ol style="flex: 1 1 320px; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: var(--text-s); line-height: 1.25">
           <sc-for list="{{ anchors }}" as="a" hint-placeholder-count="7">
-            <li style="display: flex; gap: var(--space-3)"><span style="font-size: var(--text-s); width: 28px; padding-top: 6px">{{ a.n }}</span><a href="{{ a.href }}">{{ a.label }}</a></li>
+            <li style="display: flex; align-items: baseline; gap: var(--space-3)"><span style="font-size: var(--text-s); width: 28px; flex: none">{{ a.n }}</span><a href="{{ a.href }}">{{ a.label }}</a></li>
           </sc-for>
         </ol>
 
@@ -287,7 +291,9 @@
 <script type="text/x-dc" data-dc-script data-props="{&quot;variant&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;rot&quot;,&quot;scarlett&quot;,&quot;schwarz-weiss&quot;],&quot;default&quot;:&quot;rot&quot;,&quot;tsType&quot;:&quot;'rot' | 'scarlett' | 'schwarz-weiss'&quot;,&quot;section&quot;:&quot;Variante&quot;},&quot;redTone&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;options&quot;:[&quot;#FF3F13&quot;,&quot;#F5332C&quot;],&quot;default&quot;:&quot;#FF3F13&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Variante&quot;},&quot;bwAccent&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Variante&quot;},&quot;formMode&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;demo-success&quot;,&quot;demo-error&quot;,&quot;live&quot;],&quot;default&quot;:&quot;live&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Formular&quot;},&quot;schlussLogo&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;signatur&quot;,&quot;gross&quot;],&quot;default&quot;:&quot;gross&quot;,&quot;tsType&quot;:&quot;'signatur' | 'gross'&quot;},&quot;kontrast&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;stark&quot;,&quot;normal&quot;],&quot;default&quot;:&quot;stark&quot;,&quot;tsType&quot;:&quot;'stark' | 'normal'&quot;}}">
 const DE = {
   bar: { city: 'Wien und München. Und dort, wo man mich braucht.', contact: 'Kontakt →' },
-  hero: { mottoA: 'Das Ende von ', mottoHl: 'vielleicht', sub: 'Klarheit in Marke und Kommunikation.', place: 'Wien und München. Und dort, wo man mich braucht.' },
+  hero: { mottoA: 'Das Ende von ', mottoHl: 'vielleicht', sub: 'Klarheit in Marke und Kommunikation.', place: 'Wien und München. Und dort, wo man mich braucht.',
+    introA: 'Es gibt diesen Moment, in dem aus „Wir könnten“ ein „Wir machen“ wird. Die Diskussion kommt auf den Punkt, die Richtung stimmt, und alle wissen, warum sie diesen Weg einschlagen. Dafür braucht es Erfahrung, gute Fragen und manchmal den Mut zur unbequemen Antwort. Das bringe ich in die Zusammenarbeit mit Unternehmen und Agenturen ein.',
+    introB: 'Nirgends hält sich das „vielleicht“ derzeit so hartnäckig wie bei AI. Wo sie in Kommunikation und Markenarbeit wirklich trägt und wo nicht, lässt sich klären – und dann auch umsetzen.' },
   anchors: ['Kern', 'Formate', 'Second Opinion', 'Sichtbar', 'Netzwerk', 'Über mich', 'Kontakt'],
   core: {
     label: 'Der Kern', title: 'eine disziplin.',
@@ -373,7 +379,9 @@ const DE = {
 
 const EN = {
   bar: { city: 'Vienna and Munich. And wherever I\'m needed.', contact: 'Contact →' },
-  hero: { mottoA: 'The end of ', mottoHl: 'maybe', sub: 'Clarity in brand and communication.', place: 'Vienna and Munich. And wherever I\'m needed.' },
+  hero: { mottoA: 'The end of ', mottoHl: 'maybe', sub: 'Clarity in brand and communication.', place: 'Vienna and Munich. And wherever I\'m needed.',
+    introA: 'There is a moment when “we could” becomes “we will”. The discussion comes to the point, the direction is right, and everyone knows why they are taking this path. That takes experience, good questions and sometimes the courage to give an uncomfortable answer. That is what I bring to working with companies and agencies.',
+    introB: 'Nowhere does “maybe” hold on as stubbornly right now as with AI. Where it really carries weight in communication and brand work, and where it does not, can be worked out – and then put into practice.' },
   anchors: ['Core', 'Formats', 'Second Opinion', 'Proof', 'Network', 'About', 'Contact'],
   core: {
     label: 'The core', title: 'one discipline.',
